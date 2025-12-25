@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400&display=swap');
+
+.bg-light {
+    background-image: url("./images/bg-light.png");
+    background-repeat: no-repeat;
+    background-size: cover
+}
+
+.poppins {
+    font-family: "Poppins", serif;
+    font-weight: 400;
+}
