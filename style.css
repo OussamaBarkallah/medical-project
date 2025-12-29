@@ -1,12 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+    --logo-indigo: #4338ca; /* Indigo-700 */
+    --logo-teal: #14b8a6;   /* Teal-500 */
+}
 
 .bg-light {
     background-image: url("./images/bg-light.png");
     background-repeat: no-repeat;
-    background-size: cover
+    background-size: cover;
+    background-color: #f8fafc; /* Ajout d'un fond de secours très clair */
 }
 
 .poppins {
-    font-family: "Poppins", serif;
+    font-family: "Poppins", sans-serif;
     font-weight: 400;
+}
+
+/* Optionnel : Amélioration du contraste pour la lisibilité */
+.text-balance {
+    text-wrap: balance;
 }
